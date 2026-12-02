@@ -3498,7 +3498,7 @@ window.CSJOBS_JOBS = [
   },
   {
     "Posted Date": "2026-09-22",
-    "Application Deadline": "2026-11-19 23:59 Pacific Time (review date; full consideration; final 2027-06-30 23:59 Pacific Time)",
+    "Application Deadline": "2026-11-19 23:59 Pacific Time (earliest recorded review/full consideration; next review 2026-12-03 23:59 Pacific Time; final 2027-06-30 23:59 Pacific Time)",
     "Application Materials": "AMS standard cover sheet; Research statement; Teaching statement; Curriculum vitae; Publications list; Three to ten reference letters, including at least one addressing teaching; Optional cover letter",
     "University": "University of California, San Diego",
     "Department": "Mathematics, Division of Physical Sciences",
@@ -4080,5 +4080,83 @@ window.CSJOBS_JOBS = [
     "Listing Link": "https://faculty-searches.mit.edu/soe/imes-search/",
     "Input Tokens": "0",
     "Output Tokens": "0"
+  },
+  {
+    "Posted Date": "2026-12-01",
+    "Application Deadline": "2026-01-31 (46879BR narrative deadline; unresolved year conflict with portal closing 2027-01-31; 46877BR quantum and 46868BR senior positions close 2027-01-15)",
+    "Application Materials": "Cover letter; Curriculum vitae; Research statement; Teaching statement; List of three or more references",
+    "University": "Texas Tech University",
+    "Department": "Department of Computer Science",
+    "Position Title": "Assistant/Associate/Full Professor in Computer Science",
+    "Lat/Long": "33.5843, -101.8783",
+    "City": "Lubbock, Texas",
+    "Listing Link": "https://careercenter.cra.org/jobs?job_id=2632",
+    "Input Tokens": "753",
+    "Output Tokens": "280"
+  },
+  {
+    "Posted Date": "2026-11-30",
+    "Application Deadline": "2027-01-10 (priority review begins; applications received by this date receive priority consideration). Later deadline: 2027-01-31 at 23:59 Eastern Time.",
+    "Application Materials": "Cover letter identifying research area(s) and potential departmental homes; Curriculum vitae; Research statement (up to 2 pages); Teaching and mentoring statement (1–2 pages); Contact information for three references",
+    "University": "Stony Brook University",
+    "Department": "University-wide Quantum Institute; home department to be determined",
+    "Position Title": "Assistant or Associate Professor in Quantum Information Science and Engineering",
+    "Lat/Long": "40.9176, -73.1230",
+    "City": "Stony Brook, New York",
+    "Listing Link": "https://careercenter.cra.org/jobs?job_id=2628",
+    "Input Tokens": "1643",
+    "Output Tokens": "341"
+  },
+  {
+    "Posted Date": "2026-10-16",
+    "Application Deadline": "2026-11-15 23:59:59 Eastern Time (full consideration; MathJobs deadline; USC portal final 2027-05-15)",
+    "Application Materials": "Application letter; CV; Research statement; Teaching statement; Publications list; Four reference letters (three research, one teaching); AMS cover sheet preferred; Teaching and mentoring diverse backgrounds statement encouraged; Submit through both MathJobs and https://facultypositions.usc.edu/FAS/application/position?postingId=REQ20181991",
+    "University": "University of Southern California",
+    "Department": "Mathematics, Dornsife College",
+    "Position Title": "Tenure-Track Assistant / Associate / Full Professor of Mathematics (including Mathematical Statistics and AI)",
+    "Lat/Long": "",
+    "City": "Los Angeles, California",
+    "Listing Link": "https://www.mathjobs.org/jobs/list/29341",
+    "Input Tokens": "0",
+    "Output Tokens": "0"
+  },
+  {
+    "Posted Date": "",
+    "Application Deadline": "2026-10-26 (review begins; apply early for full and timely consideration; open until filled)",
+    "Application Materials": "Cover letter; CV; Job market paper (additional papers welcome); Research statement; Teaching statement; Three reference contacts (letters later); Optional publications list",
+    "University": "George Washington University",
+    "Department": "Information Systems and Technology Management, School of Business",
+    "Position Title": "Tenure-Track Assistant Professor of Information Systems and Technology Management (AI)",
+    "Lat/Long": "",
+    "City": "Washington, DC",
+    "Listing Link": "https://www.gwu.jobs/postings/128790",
+    "Input Tokens": "0",
+    "Output Tokens": "0"
+  },
+  {
+    "Posted Date": "",
+    "Application Deadline": "2026-11-09 (review begins; submit by 2026-11-09; apply early: initiate materials by October 25, year unstated, for INFORMS discussions; open until filled)",
+    "Application Materials": "Cover letter; CV; Three reference contacts; Research statement; Teaching statement; Optional sample publications, publications list, course evaluations",
+    "University": "George Washington University",
+    "Department": "Decision Sciences, School of Business",
+    "Position Title": "Tenure-Track Assistant Professor of Analytics and AI",
+    "Lat/Long": "",
+    "City": "Washington, DC",
+    "Listing Link": "https://www.gwu.jobs/postings/129068",
+    "Input Tokens": "0",
+    "Output Tokens": "0"
+  },
+  {
+    "Posted Date": "2026-12-01",
+    "Application Deadline": "2027-01-08 23:59:59 Eastern Time (AJO deadline; review begins and priority consideration; later applications considered until filled)",
+    "Application Materials": "Cover letter identifying a potential departmental home; Curriculum vitae; Research statement (maximum three pages); Teaching and mentoring statement (maximum three pages); Names and contact information for 3–5 references",
+    "University": "Duke University",
+    "Department": "Pratt School of Engineering; primary appointment in Biomedical Engineering, Civil and Environmental Engineering, Electrical and Computer Engineering, or Mechanical Engineering and Materials Science, with a joint appointment in the Institute for AI Engineering",
+    "Position Title": "Assistant/Associate/Full Professor in AI Engineering",
+    "Lat/Long": "36.0014, -78.9382",
+    "City": "Durham, North Carolina",
+    "Listing Link": "https://academicjobsonline.org/ajo/jobs/33573",
+    "Input Tokens": "1367",
+    "Output Tokens": "293"
   }
 ];
