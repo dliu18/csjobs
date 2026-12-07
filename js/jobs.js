@@ -521,8 +521,8 @@ window.CSJOBS_JOBS = [
   },
   {
     "Posted Date": "2026-09-03",
-    "Application Deadline": "2026-11-01",
-    "Application Materials": "Application materials submitted through the Harvard ARIeS portal; specific documents are not listed",
+    "Application Deadline": "2026-11-01 (review begins; rolling review until filled; early applications encouraged)",
+    "Application Materials": "Cover letter; CV; Teaching/advising statement; Research statement; Service statement; Names and contact information for 3–5 references; At least three recommendation letters required for a complete application, including one from someone who was not an undergraduate, graduate or postdoctoral advisor; Publications if applicable",
     "University": "Harvard University",
     "Department": "Department of Statistics, Faculty of Arts and Sciences",
     "Position Title": "Tenure-Track Professor in Statistics and AI",
@@ -3537,7 +3537,7 @@ window.CSJOBS_JOBS = [
   },
   {
     "Posted Date": "2026-11-17",
-    "Application Deadline": "2026-12-21 (applications received by this date receive full consideration; review continues until the position is filled)",
+    "Application Deadline": "2026-12-21 (AJO full consideration; CRA and application portal instead say 2027-01-04 for full consideration; source conflict). Review continues until filled.",
     "Application Materials": "Cover letter; Curriculum vitae; Research statement (up to 5 pages); Teaching philosophy statement (up to 2 pages); Names and contact information for 3–5 references; recommendation letters will be solicited",
     "University": "Rice University",
     "Department": "Department of Electrical and Computer Engineering",
@@ -4158,5 +4158,83 @@ window.CSJOBS_JOBS = [
     "Listing Link": "https://academicjobsonline.org/ajo/jobs/33573",
     "Input Tokens": "1367",
     "Output Tokens": "293"
+  },
+  {
+    "Posted Date": "2026-12-03",
+    "Application Deadline": "2026-11-30 (full-consideration deadline; applications may be accepted until the position is filled, and interviews may occur before this date)",
+    "Application Materials": "Cover letter; Curriculum vitae; Teaching statement; Research statement; Service statement; Names and contact information for three professional references (letters not required initially)",
+    "University": "University of Illinois Urbana-Champaign",
+    "Department": "Department of Civil and Environmental Engineering, The Grainger College of Engineering",
+    "Position Title": "Assistant Professor in Rail Systems, Operations, and Safety",
+    "Lat/Long": "40.1020, -88.2272",
+    "City": "Urbana, Illinois",
+    "Listing Link": "https://academicjobsonline.org/ajo/jobs/33601",
+    "Input Tokens": "2094",
+    "Output Tokens": "239"
+  },
+  {
+    "Posted Date": "2026-12-04",
+    "Application Deadline": "2027-01-05 (full consideration; application review begins on this date). Applications may be considered afterward until the positions are filled or the posting closes.",
+    "Application Materials": "Cover letter identifying research thrusts and preferred rank; Curriculum vitae; Contact information for at least three professional references; Research statement (up to 5 pages); Teaching statement (up to 5 pages)",
+    "University": "The University of Texas at San Antonio",
+    "Department": "Department of Computer Engineering, College of AI, Cyber and Computing",
+    "Position Title": "Assistant, Associate, or Full Professor of Computer Engineering",
+    "Lat/Long": "29.5829, -98.6190",
+    "City": "San Antonio, Texas",
+    "Listing Link": "https://academicjobsonline.org/ajo/jobs/33607",
+    "Input Tokens": "2172",
+    "Output Tokens": "244"
+  },
+  {
+    "Posted Date": "2026-11-30",
+    "Application Deadline": "2026-12-15 (apply by this date for Winter/Spring interview consideration; apply early). Portal closing: 2027-02-26 (time and time zone unstated); narrative says applications continue until a suitable candidate pool is identified.",
+    "Application Materials": "Cover letter; Curriculum vitae; Research statement; Teaching statement; Address contributions to the Common Good in teaching, research and/or service statement; Contact information for three professional references; Prior course feedback strongly encouraged for applicants with teaching experience",
+    "University": "University of Massachusetts Amherst",
+    "Department": "Computer Science, Manning College of Information and Computer Sciences; Institute for Applied Life Sciences",
+    "Position Title": "Tenure-Track Assistant / Associate Professor — Computer Science & Biohybrid Systems",
+    "Lat/Long": "",
+    "City": "Amherst, Massachusetts",
+    "Listing Link": "https://careers.umass.edu/jobs/assistant-associate-professor-computer-science-biohybrid-systems-amherst-massachusetts-united-states",
+    "Input Tokens": "0",
+    "Output Tokens": "0"
+  },
+  {
+    "Posted Date": "2026-12-04",
+    "Application Deadline": "2027-03-01 (guaranteed consideration; portal deadline to apply; AJO specifies 23:59:59 EST). Position remains open until filled.",
+    "Application Materials": "Application letter; Curriculum vitae; Three research dissemination samples, such as publications or conference presentations; Research statement (maximum three pages); Teaching dossier with teaching philosophy and experience (maximum two pages), plus teaching evaluations if applicable; EDI statement (maximum one page); Names and contact information for three references",
+    "University": "Toronto Metropolitan University",
+    "Department": "Department of Mechanical, Industrial, and Mechatronics Engineering (MIME)",
+    "Position Title": "Assistant Professor of Mechatronics Engineering—Advanced Control and Estimation",
+    "Lat/Long": "43.6577, -79.3788",
+    "City": "Toronto, Ontario",
+    "Listing Link": "https://academicjobsonline.org/ajo/jobs/33614",
+    "Input Tokens": "2336",
+    "Output Tokens": "268"
+  },
+  {
+    "Posted Date": "2026-12-04",
+    "Application Deadline": "2027-01-04 (review begins approximately; may continue until filled)",
+    "Application Materials": "Curriculum vitae (single PDF, maximum 5 MB); Combined PDF (maximum 5 MB) containing cover letter, research statement, and teaching and mentoring statement; Three references requested only from semi-finalists",
+    "University": "Barnard College",
+    "Department": "Computer Science",
+    "Position Title": "Herbert and Florence Irving Assistant/Associate/Professor of Computer Science (cancer-related research)",
+    "Lat/Long": "40.8098, -73.9632",
+    "City": "New York, New York",
+    "Listing Link": "https://careercenter.cra.org/jobs?job_id=2638",
+    "Input Tokens": "710",
+    "Output Tokens": "389"
+  },
+  {
+    "Posted Date": "2026-10-22",
+    "Application Deadline": "2027-01-01 23:59 Eastern Time (portal deadline; full consideration). Narrative and department say applications from 2027-01-02 receive rolling consideration until filled; later portal availability unconfirmed.",
+    "Application Materials": "Cover letter; CV; Research statement; Teaching statement; Three representative publications; Names and contact information for three references; On-campus interview candidates must provide written references and a presentation",
+    "University": "Stony Brook University",
+    "Department": "Department of Technology, AI and Society, College of Engineering and Applied Sciences",
+    "Position Title": "Tenure-Track Assistant / Associate Professor — AI and Society",
+    "Lat/Long": "",
+    "City": "Stony Brook, New York",
+    "Listing Link": "https://apply.interfolio.com/195848",
+    "Input Tokens": "0",
+    "Output Tokens": "0"
   }
 ];
