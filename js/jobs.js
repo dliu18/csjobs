@@ -1847,7 +1847,7 @@ window.CSJOBS_JOBS = [
   },
   {
     "Posted Date": "2026-10-16",
-    "Application Deadline": "2026-12-01 (encouraged for full consideration; open until filled)",
+    "Application Deadline": "2026-12-01 (AJO full consideration; CRA and application portal instead say 2027-01-04 for full consideration; source conflict). Review continues until filled.",
     "Application Materials": "Curriculum vitae; Research statement (up to five pages); Teaching philosophy statement (up to two pages); Names and contact information for 3–5 professional references",
     "University": "Rice University",
     "Department": "George R. Brown School of Engineering and Computing; potential appointment in Statistics, Computer Science, or Electrical and Computer Engineering",
@@ -2172,7 +2172,7 @@ window.CSJOBS_JOBS = [
   },
   {
     "Posted Date": "2026-10-22",
-    "Application Deadline": "2026-11-05 23:59 Pacific Time (HCI portal full consideration; HCI narrative instead says 2026-12-05; AI/ML and Systems full consideration 2026-12-01 23:59 Pacific Time; all close 2027-04-01 23:59 Pacific Time)",
+    "Application Deadline": "2026-11-05 23:59 Pacific Time (historically recorded HCI portal full consideration); HCI narrative review 2026-12-05, current portal next review 2026-12-08 23:59 Pacific Time, final closing 2027-03-31 23:59 Pacific Time. AI/ML and Systems full consideration 2026-12-01 23:59 Pacific Time; final closing 2027-04-01 23:59 Pacific Time.",
     "Application Materials": "Not specified in listing; CS AI/ML and Systems: cover letter, CV, research and teaching statements, sample research publications, three reference contacts (JPF10341/JPF10340)",
     "University": "University of California, Irvine",
     "Department": "Donald Bren School of Information and Computer Sciences; Departments of Informatics and Computer Science",
@@ -3498,7 +3498,7 @@ window.CSJOBS_JOBS = [
   },
   {
     "Posted Date": "2026-09-22",
-    "Application Deadline": "2026-11-19 23:59 Pacific Time (earliest recorded review/full consideration; next review 2026-12-03 23:59 Pacific Time; final 2027-06-30 23:59 Pacific Time)",
+    "Application Deadline": "2026-11-19 23:59 Pacific Time (earliest recorded review/full consideration; subsequent review 2026-12-03 23:59 Pacific Time; current next review 2026-12-17 23:59 Pacific Time; final 2027-06-30 23:59 Pacific Time)",
     "Application Materials": "AMS standard cover sheet; Research statement; Teaching statement; Curriculum vitae; Publications list; Three to ten reference letters, including at least one addressing teaching; Optional cover letter",
     "University": "University of California, San Diego",
     "Department": "Mathematics, Division of Physical Sciences",
@@ -4234,6 +4234,58 @@ window.CSJOBS_JOBS = [
     "Lat/Long": "",
     "City": "Stony Brook, New York",
     "Listing Link": "https://apply.interfolio.com/195848",
+    "Input Tokens": "0",
+    "Output Tokens": "0"
+  },
+  {
+    "Posted Date": "2026-12-07",
+    "Application Deadline": "2027-01-11 (Immersive Healthcare Experiences review); 2027-02-01 (Industrial Design review; open until filled); 2027-02-08 (Fashion Merchandising & Design review; open until filled). AJO umbrella deadline: 2027-02-08 23:59:59 EST. Dates for separately advertised Experience Design/HCI and Property Management remain unverified; no matching requisitions on linked hiring page.",
+    "Application Materials": "See individual job announcements for required application materials",
+    "University": "Virginia Tech",
+    "Department": "College of Architecture, Arts, and Design",
+    "Position Title": "Multiple Faculty Opportunities",
+    "Lat/Long": "37.2296, -80.4139",
+    "City": "Blacksburg, Virginia",
+    "Listing Link": "https://academicjobsonline.org/ajo/jobs/33621",
+    "Input Tokens": "749",
+    "Output Tokens": "255"
+  },
+  {
+    "Posted Date": "2026-12-08",
+    "Application Deadline": "2027-01-04 (application review begins; applications accepted until positions are filled)",
+    "Application Materials": "Cover letter (indicate U.S. citizenship); Two-page resume; Contact information for three professional references; Full academic CV; Teaching statement; Research plan; Optional additional materials and narrative-question responses",
+    "University": "United States Naval Academy",
+    "Department": "Computer Science Department",
+    "Position Title": "Assistant Professor in Computer Science and/or Data Science",
+    "Lat/Long": "38.9833, -76.4951",
+    "City": "Naval Academy, Maryland",
+    "Listing Link": "https://careercenter.cra.org/jobs?job_id=2647",
+    "Input Tokens": "717",
+    "Output Tokens": "300"
+  },
+  {
+    "Posted Date": "2026-09-23",
+    "Application Deadline": "Open until filled (review continues until filled; no dated review or closing cutoff published)",
+    "Application Materials": "Cover letter; CV; Research statement; One research writing sample; Teaching statement addressing Operations Management; Teaching evaluations if available; PhD status statement for ABD candidates; Three reference contacts (letters requested later)",
+    "University": "Binghamton University (SUNY)",
+    "Department": "School of Management; Management Information Systems",
+    "Position Title": "Tenure-Track Assistant Professor of Management Information Systems — Operations and Supply Chain Management",
+    "Lat/Long": "",
+    "City": "Binghamton, New York",
+    "Listing Link": "https://binghamton.interviewexchange.com/jobofferdetails.jsp?JOBID=205076",
+    "Input Tokens": "0",
+    "Output Tokens": "0"
+  },
+  {
+    "Posted Date": "2026-12-08",
+    "Application Deadline": "2027-01-10 23:59 Pacific Time (review and full consideration); final closing 2027-08-31 23:59 Pacific Time. Later applications considered only if the position remains unfilled.",
+    "Application Materials": "Cover letter; Curriculum vitae; Research statement; Teaching statement; Three to five reference letters required at initial review; Teaching evaluations (optional)",
+    "University": "University of California, San Diego",
+    "Department": "Halıcıoğlu Data Science Institute (HDSI)",
+    "Position Title": "Tenure-Track Assistant Professor — Data Science, Computing and AI (Broad Area)",
+    "Lat/Long": "",
+    "City": "San Diego, California",
+    "Listing Link": "https://apol-recruit.ucsd.edu/JPF04706",
     "Input Tokens": "0",
     "Output Tokens": "0"
   }
