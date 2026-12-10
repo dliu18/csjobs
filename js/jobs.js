@@ -4288,5 +4288,31 @@ window.CSJOBS_JOBS = [
     "Listing Link": "https://apol-recruit.ucsd.edu/JPF04706",
     "Input Tokens": "0",
     "Output Tokens": "0"
+  },
+  {
+    "Posted Date": "2026-10-15",
+    "Application Deadline": "2026-12-01 23:59:59 (MathJobs deadline/full consideration; time zone unspecified). Earlier narrative review begins November 15 (year unstated); review continues until filled; Oracle application remains open.",
+    "Application Materials": "Cover letter; CV; Research statement; Teaching statement; Four recommendation letters, including one addressing teaching. Oracle instructs submission through Tulane online system; MathJobs also provides submission at https://www.mathjobs.org/jobs/list/29142.",
+    "University": "Tulane University",
+    "Department": "Department of Mathematics, School of Science and Engineering",
+    "Position Title": "Tenure-Track Assistant Professor — Probability and Statistics",
+    "Lat/Long": "",
+    "City": "New Orleans, Louisiana",
+    "Listing Link": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2051/",
+    "Input Tokens": "0",
+    "Output Tokens": "0"
+  },
+  {
+    "Posted Date": "2026-10-12",
+    "Application Deadline": "2026-12-01 23:59:59 (MathJobs deadline/full consideration; time zone unspecified). Earlier narrative review begins November 15 (year unstated); review continues until filled; Oracle application remains open.",
+    "Application Materials": "Cover letter; CV; Research statement; Teaching statement; Four recommendation letters, including one addressing teaching. Oracle instructs submission through Tulane online system; MathJobs also provides submission at https://www.mathjobs.org/jobs/list/29143.",
+    "University": "Tulane University",
+    "Department": "Department of Mathematics, School of Science and Engineering",
+    "Position Title": "Tenure-Track Assistant Professor — Mathematical Foundations of Machine Learning and Artificial Intelligence",
+    "Lat/Long": "",
+    "City": "New Orleans, Louisiana",
+    "Listing Link": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2075/",
+    "Input Tokens": "0",
+    "Output Tokens": "0"
   }
 ];
